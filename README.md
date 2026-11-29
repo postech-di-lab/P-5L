@@ -10,6 +10,8 @@ P-5L integrates the following three lightweight technologies to reduce model siz
 - Large language model parameter compression that reduces model size while maintaining high expressive power.
 - Efficient large language model inference for fast computation and reduced memory usage.
 
+![P-5L Pipeline](./blob/figures/structure.png)
+
 These three technologies are modularized and applied sequentially, allowing the pipeline to be adapted to different language models and the available computational resources of target local systems.
 
 # Authors
