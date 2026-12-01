@@ -1,0 +1,26 @@
+{
+  "include": ["timelychat", "utils"],
+  "venvPath": "venv",
+
+  "reportUnknownVariableType": false,
+  "reportUnknownMemberType": false,
+  "reportUnusedImport": true,
+  "reportUnusedVariable": true,
+  "reportUnusedClass": true,
+  "reportUnusedFunction": true,
+  "reportImportCycles": true,
+  "reportTypeshedErrors": true,
+  "reportOptionalMemberAccess": true,
+  "reportUntypedBaseClass": true,
+  "reportPrivateUsage": true,
+  "reportConstantRedefinition": true,
+  "reportInvalidStringEscapeSequence": true,
+  "reportUnnecessaryIsInstance": true,
+  "reportUnnecessaryCast": true,
+  "reportAssertAlwaysTrue": true,
+  "reportSelfClsParameterName": true,
+  "reportMissingImports": false,
+
+  "pythonVersion": "3.10",
+  "pythonPlatform": "Linux"
+}
