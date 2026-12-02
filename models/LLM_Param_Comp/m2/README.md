@@ -53,3 +53,5 @@ python train.py \
     --num_lenses 4 \
     --perspective_dropout 0.25
 ```
+
+Dataset is available at [https://github.com/junyoungkim0823/PRISM/tree/main/data/processed](https://github.com/junyoungkim0823/PRISM/tree/main/data/processed)
