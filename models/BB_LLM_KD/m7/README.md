@@ -22,3 +22,5 @@ for zero-shot ranking
 
 for fine-tuned ranking
 - python uncertainty_hug.py --nper 5 --nhist 20 --ncan 20 --bs 5 --ind Candidate --ind_env [ ] --ind_sym A --title_env "'" "'" --dataset ml-1m --model meta-llama/Meta-Llama-3.1-8B-Instruct --model_ft model/ml-1m/Meta-Llama-3.1-8B-Instruct_3
+
+Dataset is available at [https://github.com/WonbinKweon/UNC_LLM_REC_WWW2025/tree/main/data/ml-1m](https://github.com/WonbinKweon/UNC_LLM_REC_WWW2025/tree/main/data/ml-1m)
