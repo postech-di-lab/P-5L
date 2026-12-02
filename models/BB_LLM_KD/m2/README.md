@@ -40,3 +40,5 @@ For TRACER, specify backbone recommender and dataset as follows:
 ```
 python3 train.py --base_rec LightGCN --tracer --dataset yelp
 ```
+
+Dataset is available at [https://github.com/woo-joo/TRACER_CIKM26/tree/main/datasets](https://github.com/woo-joo/TRACER_CIKM26/tree/main/datasets)
