@@ -25,3 +25,5 @@ python3 train.py --dataset amazon-beauty
   year={2026}
 }
 ```
+
+Dataset is available at [https://github.com/woo-joo/FLAME_SIGIR26/tree/main/datasets](https://github.com/woo-joo/FLAME_SIGIR26/tree/main/datasets)
