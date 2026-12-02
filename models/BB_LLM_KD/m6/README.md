@@ -121,3 +121,5 @@ python train_noise_robust.py  --data cora_ml --noise_type llm  --method clnode -
 
 
 
+
+Model prediction data is available at [https://github.com/kimsu55/BeGIN/tree/main/dataset/model_prediction](https://github.com/kimsu55/BeGIN/tree/main/dataset/model_prediction)
