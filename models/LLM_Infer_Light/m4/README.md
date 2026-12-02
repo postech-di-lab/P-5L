@@ -36,3 +36,9 @@ conda env create -f d3rec_env.yml
 ## Semi-synthetic experiments
 
 - Similar to the real-world experiments
+
+Datasets are available at:
+
+- [https://github.com/c0natus/D3Rec/tree/main/Real-world/dataset](https://github.com/c0natus/D3Rec/tree/main/Real-world/dataset)
+- [https://github.com/c0natus/D3Rec/tree/main/Synthetic/dataset](https://github.com/c0natus/D3Rec/tree/main/Synthetic/dataset)
+- [https://github.com/c0natus/D3Rec/tree/main/datasets](https://github.com/c0natus/D3Rec/tree/main/datasets)
