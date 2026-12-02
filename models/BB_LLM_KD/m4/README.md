@@ -317,5 +317,3 @@ To cite MemeSafetyBench, please cite our paper with the following BibTeX entry:
     pages = "30533--30576"
 }
 ```
-
-Evaluation data is available at [https://github.com/oneonlee/Meme-Safety-Bench/tree/main/src/evaluation/moderation_judge_results](https://github.com/oneonlee/Meme-Safety-Bench/tree/main/src/evaluation/moderation_judge_results)
