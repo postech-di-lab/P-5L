@@ -39,3 +39,5 @@ If you use this code or our method in your research, please cite our paper:
   year={2025}
 }
 ```
+
+Dataset is available at [https://github.com/Gyu-Seok-Lee/CDiff4Rec_WWW25/blob/main/datasets.zip](https://github.com/Gyu-Seok-Lee/CDiff4Rec_WWW25/blob/main/datasets.zip)
