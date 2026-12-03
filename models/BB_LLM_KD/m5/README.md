@@ -59,6 +59,8 @@ If you find this repository useful in your research, please consider citing our 
   pages={1798--1808},
   year={2025}
 }
-'''
+```
 
-Dataset is available at [https://github.com/Jaehyung-Lim/F3CRec-CIKM-25/tree/main/fcrec_data/dataset/ml-100k](https://github.com/Jaehyung-Lim/F3CRec-CIKM-25/tree/main/fcrec_data/dataset/ml-100k)
+## 4. Dataset
+
+The dataset is available [here](https://github.com/Jaehyung-Lim/F3CRec-CIKM-25/tree/main/fcrec_data/dataset/ml-100k).
